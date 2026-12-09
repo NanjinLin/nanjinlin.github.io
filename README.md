@@ -27,7 +27,7 @@ Windows 的构建命令通过一个很小的退出兼容层，让 HTTP 预渲染
 
 主要内容集中在 `content/site.ts`，布局在 `app/page.tsx`，样式在 `app/globals.css`。`ResourceLink` 保持纯文字链接；外部链接在新标签页打开，并使用 `noopener noreferrer`。
 
-当前使用已确认的姓名 **Hongyun Wang**、邮箱 `2518400042@smail.nju.edu.cn`、[个人 GitHub](https://github.com/NanjinLin) 和 [CUDA 项目仓库](https://github.com/NanjinLin/cuda-performance-engineering)。
+当前使用已确认的姓名 **Hongyun Wang**、邮箱 `linxinan416@gmail.com`、[个人 GitHub](https://github.com/NanjinLin) 和 [CUDA 项目仓库](https://github.com/NanjinLin/cuda-performance-engineering)。
 
 头像位于 `public/avatar.jpg`，直接使用用户提供的杏花与麻雀原图。桌面端以 120px 方形放在姓名左侧的现有左栏，介绍文字仍与正文对齐；手机端移到姓名上方并缩小至 96px。顶部直接显示可点击的完整邮箱，手机端链接纵向排列，长地址可自然换行。没有圆形裁剪、边框、阴影或动画。更换头像时替换该文件并同步 `app/page.tsx` 中的 alt 文本。
 

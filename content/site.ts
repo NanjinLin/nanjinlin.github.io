@@ -28,7 +28,7 @@ export const profile: Profile = {
   contactIntro:
     'I am interested in research internships and RA opportunities in high-performance GPU computing.',
   githubUrl: 'https://github.com/NanjinLin',
-  email: '2518400042@smail.nju.edu.cn',
+  email: 'linxinan416@gmail.com',
   wechat: '576033624',
 };
 

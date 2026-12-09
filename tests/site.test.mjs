@@ -100,7 +100,7 @@ test('profile and Contact use the supplied contacts without a missing CV entry',
     attributes(match[0]),
   );
   assert.equal(
-    anchors.filter((anchor) => anchor.href === 'mailto:2518400042@smail.nju.edu.cn').length,
+    anchors.filter((anchor) => anchor.href === 'mailto:linxinan416@gmail.com').length,
     2,
   );
   assert.equal(
@@ -125,11 +125,11 @@ test('profile and Contact use the supplied contacts without a missing CV entry',
   assert.equal((profileLinks.match(/<a\b/g) || []).length, 2);
   assert.match(
     profileLinks,
-    /<a href="mailto:2518400042@smail.nju.edu.cn">2518400042@smail.nju.edu.cn<\/a>/,
+    /<a href="mailto:linxinan416@gmail.com">linxinan416@gmail.com<\/a>/,
   );
   assert.doesNotMatch(profileLinks, />Email</);
   const contact = markup.match(/<section[^>]*id="contact"[^>]*>([\s\S]*?)<\/section>/)?.[1];
-  assert.ok(contact?.includes('2518400042@smail.nju.edu.cn'));
+  assert.ok(contact?.includes('linxinan416@gmail.com'));
   assert.ok(contact?.includes('github.com/NanjinLin'));
   assert.deepEqual(
     [...contact.matchAll(/<dt>([^<]+)<\/dt>/g)].map((match) => match[1]),
